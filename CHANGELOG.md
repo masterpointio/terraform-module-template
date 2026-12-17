@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.3](https://github.com/masterpointio/terraform-module-template/compare/v0.8.2...v0.8.3) (2026-12-17)
+
+
+### Bug Fixes
+
+* **ci:** run lint and tf-test on pull_request ([#81](https://github.com/masterpointio/terraform-module-template/issues/81)) ([dbc0fd2](https://github.com/masterpointio/terraform-module-template/commit/dbc0fd2d612476412c0c60f3170d7caeb7544be9))
+
 ## [0.8.2](https://github.com/masterpointio/terraform-module-template/compare/v0.8.1...v0.8.2) (2025-12-09)
 
 
