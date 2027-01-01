@@ -27,7 +27,7 @@ config {
 # See docs for more info: https://github.com/terraform-linters/tflint/blob/master/docs/user-guide/plugins.md#avoiding-rate-limiting
 plugin "aws" {
   enabled = true
-  version = "0.39.0"
+  version = "0.50.0"
   source  = "github.com/terraform-linters/tflint-ruleset-aws"
   deep_check = false
 }
