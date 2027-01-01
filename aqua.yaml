@@ -8,10 +8,10 @@
 #   - all
 registries:
   - type: standard
-    ref: v4.355.0 # renovate: depName=aquaproj/aqua-registry
+    ref: v4.596.0 # renovate: depName=aquaproj/aqua-registry
 packages:
-  - name: terraform-docs/terraform-docs@v0.20.0
-  - name: hashicorp/terraform@v1.11.4
+  - name: terraform-docs/terraform-docs@v0.25.1
+  - name: hashicorp/terraform@v1.17.3
     tags: [terraform]
   - name: opentofu/opentofu@v1.13.12
     tags: [tofu]
